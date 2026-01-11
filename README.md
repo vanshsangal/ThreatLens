@@ -118,4 +118,3 @@ The API will be available at `http://localhost:8000`
 - **Frontend**: HTML + JavaScript (to be implemented)
 - **No databases** (for MVP)
 - **No authentication** (for MVP)
-
